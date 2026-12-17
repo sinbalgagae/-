@@ -437,7 +437,9 @@ font-size:12px;padding:8px 14px;}
 
 /* 상단 바로가기 버튼 3개 한 줄 정렬 */
 .hero .cta-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:330px;margin-left:auto;margin-right:auto;}
-.hero .cta-group .btn{justify-content:center;min-width:0;height:34px;padding:6px 3px;white-space:nowrap;}
+.hero .cta-group .btn{display:flex;align-items:center;justify-content:center;min-width:0;height:34px;padding:0 3px;white-space:nowrap;line-height:1;text-align:center;gap:5px;}
+.hero .cta-group .btn span{display:block;line-height:1;margin:0;padding:0;}
+.hero .cta-group .btn svg{display:block;margin:0;}
 .hero .cta-group .btn svg{flex-shrink:0;}
 @media(max-width:360px){.hero .cta-group .btn{font-size:11px;gap:3px;}.hero .cta-group .btn svg{width:12px;height:12px;}}
 </style>
